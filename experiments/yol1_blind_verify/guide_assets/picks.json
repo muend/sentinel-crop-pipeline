@@ -1,0 +1,189 @@
+{
+  "gallery": [
+    {
+      "code": "OLV_01",
+      "subtitle": "Zeytinlik A — Klasik Aralıklı Izgara (ES04)",
+      "note": "Kuru/tozlu toprak üstünde düzenli 6–8 m aralıklı yuvarlak gümüşî-yeşil taçlar ve net dairesel gölgeler."
+    },
+    {
+      "code": "OLV_04",
+      "subtitle": "Zeytinlik B — Geleneksel Sıra Düzeni (ES01)",
+      "note": "Yol kenarında net sıra düzeni; ağaç araları açık toprak olduğu için ormandan anında ayrılır."
+    },
+    {
+      "code": "OLV_05",
+      "subtitle": "Zeytinlik C — Kuru / Kıraç Yamaç Tipi (ES02)",
+      "note": "Sürülmüş koyu toprak üstünde düzenli nokta dizilimi; Urla'nın iç kesim zeytinliklerine en çok benzeyen örneklerden."
+    },
+    {
+      "code": "OLV_03",
+      "subtitle": "Zeytinlik D — Olgun & Sık Taçlı Bahçe (ES16)",
+      "note": "Olgun zeytin ağaçları birbirine yaklaşabilir; ancak parsel kenarı keskin ve dikim sırası hâlâ okunur."
+    },
+    {
+      "code": "CIT_02",
+      "subtitle": "Narenciye A — Sık Dikim Portakal (ES08)",
+      "note": "Zeytinden belirgin biçimde daha koyu, parlak ve doygun yeşil; ağaç araları çok dardır."
+    },
+    {
+      "code": "CIT_03",
+      "subtitle": "Narenciye B — Limon Bahçesi (ES09)",
+      "note": "Düzenli koyu yeşil küreler ve aralarında ince açık renk servis koridorları (Yaz NDVI 0.66, Kış NDVI 0.73)."
+    },
+    {
+      "code": "ALM_02",
+      "subtitle": "Bademlik A — Açık Toprakta İnce Taçlar (ES09)",
+      "note": "Düzenli ızgara vardır ama taç çapı zeytinden küçüktür ve toprak görünürlüğü çok yüksektir."
+    },
+    {
+      "code": "ALM_05",
+      "subtitle": "Bademlik B — Kıraç Arazi Tipi (ES15)",
+      "note": "Küçük, seyrek, nokta nokta dizili ağaçlar; kışın yaprak döktüğü için Google Earth geçmişinde çıplak dal görünür."
+    },
+    {
+      "code": "DEC_02",
+      "subtitle": "Meyve Bahçesi A — Şeftali / Nektarin (ES04)",
+      "note": "Cetvel gibi sık paralel sıralar, canlı yeşil renk ve belirgin kış yaprak dökümü (Yaz 0.83 → Kış 0.34)."
+    },
+    {
+      "code": "DEC_03",
+      "subtitle": "Meyve Bahçesi B — Düzenli Sulanan Meyvelik (ES05)",
+      "note": "Yüksek yaz NDVI (0.74) ve düşük kış NDVI (0.25) ile herdemyeşil zeytinlikten kesin ayrılır."
+    },
+    {
+      "code": "FOR_02",
+      "subtitle": "Orman A — Doğal Çam Ormanı (ES04)",
+      "note": "Sıra veya ızgara YOKTUR; farklı boyutta koyu zümrüt ağaçlar rastgele dağılmıştır."
+    },
+    {
+      "code": "FOR_07",
+      "subtitle": "Orman B — Kapalı Kanopi Çamlık (ES16)",
+      "note": "Birbirine geçmiş koyu yeşil/sivri tepeler, sürülmemiş doğal doku — kesinlikle tarim_disi."
+    },
+    {
+      "code": "FOR_08",
+      "subtitle": "Orman C — Engebeli Doğal Yamaç (ES16)",
+      "note": "Eğim ve gölgeye uyan düzensiz ağaç örtüsü; hiçbir parsel sınırı veya tarımsal aralık izi yok."
+    },
+    {
+      "code": "MAQ_01",
+      "subtitle": "Maki A — Akdeniz Çalılığı (ES03)",
+      "note": "Basık, düzensiz çalı lekeleri ve gri-kahve doğal zemin; ağaç gölgesi ve sıra düzeni yoktur."
+    },
+    {
+      "code": "MAQ_03",
+      "subtitle": "Maki B — Seyrek Benekli Maki (ES10)",
+      "note": "Açık renk toprak/kaya üstünde dağınık küçük çalılar; uzaktan noktalar gibi görünse de ızgara düzeni yoktur."
+    },
+    {
+      "code": "MAQ_05",
+      "subtitle": "Maki C — Sık Yamaç Çalılığı (ES14)",
+      "note": "Koyu zeytin-kahve doğal mozaik; Urla'nın alçak yamaçlarında zeytinle en çok karışan görünüm."
+    },
+    {
+      "code": "VIN_06",
+      "subtitle": "Bağ A — Klasik Açık Toprak Üzüm Bağı (ES02)",
+      "note": "İnce, paralel omca çizgileri! Üstteki ağaçlık zeytin/badem parseliyle farkına dikkat edin."
+    },
+    {
+      "code": "VIN_05",
+      "subtitle": "Bağ B — Dar Sıralı Kıraç Bağ (ES16)",
+      "note": "Barkod gibi ince çizgiler; yuvarlak ağaç taçları yoktur."
+    },
+    {
+      "code": "VIN_01",
+      "subtitle": "Bağ C — Sık Telli / Yeşil Bağ (ES04)",
+      "note": "Yazın yüksek NDVI (0.80) ama kışın budanmış çıplak sıra (0.23). İnce paralel şeritler seçilir."
+    },
+    {
+      "code": "ART_02",
+      "subtitle": "Enginar A — Urla Özel Referans (ES04)",
+      "note": "Ağaç gölgesi yoktur; alçak boylu, geniş paralel sıralar ve mat gri-yeşil doku (komşu ağaçlıkla kıyaslayın)."
+    },
+    {
+      "code": "ART_05",
+      "subtitle": "Enginar B — Kış-İlkbahar Aktif Parsel (ES11)",
+      "note": "Kış NDVI yüksek (0.72), yaz düşük (0.24). Etrafındaki yuvarlak ağaç taçlarına göre tamamen yassıdır."
+    },
+    {
+      "code": "CER_04",
+      "subtitle": "Tahıl — Hasat Sonrası Arpa / Buğday (ES06)",
+      "note": "Ağaçsız, pürüzsüz halı/saman sarısı yüzey ve ince traktör/biçerdöver izleri."
+    },
+    {
+      "code": "VEG_03",
+      "subtitle": "Yazlık Sebze A — Kavun (ES05)",
+      "note": "İnce damla sulama sıraları, yüksek yaz NDVI (0.67), alçak ve gölgesiz bitki örtüsü."
+    },
+    {
+      "code": "VEG_04",
+      "subtitle": "Yazlık Sebze B — Karpuz / Malçlı Sıralar (ES08)",
+      "note": "Parlak gri-beyaz plastik malç çizgileri ve dar dikim şeritleri; ağaç dokusu kesinlikle yok."
+    },
+    {
+      "code": "FAL_04",
+      "subtitle": "Nadas — Sürülmüş Boş Tarla (ES06)",
+      "note": "Tamamen açık bej/kahve toprak ve düz sürüm çizgileri (Yaz 0.06, Kış 0.08)."
+    },
+    {
+      "code": "GRH_01",
+      "subtitle": "Sera A — Çok Tünelli Plastik Sera (BG01)",
+      "note": "Çok parlak beyaz-gri tekrar eden kemer çatılar ve keskin dikdörtgen kenarlar."
+    },
+    {
+      "code": "GRH_05",
+      "subtitle": "Sera B — Geniş Blok Sera (BG21)",
+      "note": "Işığı yansıtan parlak yarı saydam çatı yüzeyi ve çevresinde temiz servis alanı."
+    }
+  ],
+  "quiz": [
+    {
+      "code": "OLV_06",
+      "answer": "olive",
+      "answer_label": "Zeytinlik",
+      "reason": "Düzenli ızgara dizilimi, gümüşî-gri-yeşil mat taçlar, temiz toprak ve herdemyeşil kış davranışı (Kış NDVI 0.59) tipik zeytinliktir."
+    },
+    {
+      "code": "OLV_07",
+      "answer": "olive",
+      "answer_label": "Zeytinlik",
+      "reason": "Yuvarlak yumuşak taçlar, belirli sıra aralığı ve ağaç altı sürülmüş toprak dokusu; yaz/kış NDVI dengelidir (0.45 / 0.49)."
+    },
+    {
+      "code": "CIT_04",
+      "answer": "citrus_almond",
+      "answer_label": "Narenciye (Portakal)",
+      "reason": "Koyu parlak yeşil, çok sık dikim ve olağanüstü yüksek yaz/kış NDVI (0.74 / 0.81) klasik sulanan narenciye bahçesidir."
+    },
+    {
+      "code": "FOR_03",
+      "answer": "forest",
+      "answer_label": "Orman (tarim_disi)",
+      "reason": "Kutu içindeki alan tamamen sırasız, düzensiz ve doğal yamaç ormanıdır (sol üst köşedeki düzenli bahçe kutu dışındadır)."
+    },
+    {
+      "code": "MAQ_06",
+      "answer": "maquis",
+      "answer_label": "Maki (tarim_disi)",
+      "reason": "Dikim sırası veya sürüm izi olmayan düzensiz çalı/toprak mozaiği ve doğal patika — kesinlikle tarim_disi."
+    },
+    {
+      "code": "VIN_03",
+      "answer": "vineyard",
+      "answer_label": "Bağ (bag)",
+      "reason": "Yuvarlak ağaç tacı yerine ince paralel omca sıraları ve belirgin mevsimsel NDVI farkı (Yaz 0.72 → Kış 0.23) bağ göstergesidir."
+    },
+    {
+      "code": "ART_04",
+      "answer": "annual",
+      "answer_label": "Enginar (yillik_tarla_sebze)",
+      "reason": "Ağaç gölgesi olmayan alçak, geniş paralel sürüm sıraları ve kış-ilkbahar aktif fenoloji (Kış NDVI 0.76, Yaz 0.23) tipik enginardır."
+    },
+    {
+      "code": "GRH_02",
+      "answer": "greenhouse",
+      "answer_label": "Sera (sera)",
+      "reason": "Yan yana sıralanmış parlak beyaz/yarı saydam tünel çatılar ve keskin yapısal sınırlar serayı hemen ele verir."
+    }
+  ]
+}
